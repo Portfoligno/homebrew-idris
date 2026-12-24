@@ -1,5 +1,5 @@
 {
-  "default": "2026.11.04",
+  "default": "2026.12.23",
   "versions": {
     "2026.05.02": {
       "bottle": {
@@ -14238,6 +14238,147 @@
         "sha256": "7569193dcdda7fce25bc05a64b0f703962b7a9b9fc4d48b76a02e97421177f12"
       },
       "version": "2026.11.04"
+    },
+    "2026.12.23": {
+      "bottle": {
+        "cellar": "any",
+        "entries": [
+          {
+            "os": "arm64_sequoia",
+            "sha256": null
+          },
+          {
+            "os": "arm64_sonoma",
+            "sha256": null
+          }
+        ],
+        "rebuild": 0,
+        "root_url": "https://github.com/Portfoligno/homebrew-idris/releases/download/idris2-pack-2026.12.23"
+      },
+      "collection": "nightly-261223",
+      "idris2": {
+        "commit": "0f3cee3f0973e7b8d5eb3e23a1308897aee414bb",
+        "sha256": "6bba91e87eb8071276cf0dcfd4ee7372976120972983a482b9c0995d62261fbe"
+      },
+      "libraries": [
+        {
+          "ipkgs": [
+            "algebra.ipkg"
+          ],
+          "name": "pack-dep-algebra",
+          "sha256": "ba915e7744a3f370978c1a0cc22c5176935284d43584ac20c770db5855dc86e6",
+          "url": "https://github.com/stefan-hoeck/idris2-algebra/archive/c2e43435cbd0fc52ea37167bc75b054cc9d0ce9f.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "elab-util.ipkg"
+          ],
+          "name": "pack-dep-elab-util",
+          "sha256": "26d897d614b4447bbcb5ecaaa0c3823ee4645788a0f407792548032c885dae2f",
+          "url": "https://github.com/stefan-hoeck/idris2-elab-util/archive/7e0258ef161bca906780d989f4f25e1838aa2cd1.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "filepath.ipkg"
+          ],
+          "name": "pack-dep-filepath",
+          "sha256": "681105b67a528329c12bff59d4359c6b7d2906ad9f8935c1392057ec550d48a2",
+          "url": "https://github.com/stefan-hoeck/idris2-filepath/archive/4e8fe9af80d457adc63904ebf58e223ba35c62aa.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "finite.ipkg"
+          ],
+          "name": "pack-dep-finite",
+          "sha256": "74090af639c03c37e27e1a2e13fa19779582c88d5531e3d32f3ca1480a1741a3",
+          "url": "https://github.com/stefan-hoeck/idris2-finite/archive/d8defd1adfd4851803025f85edd5cc12c833cccc.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "getopts.ipkg"
+          ],
+          "name": "pack-dep-getopts",
+          "sha256": "904ef2a23953856655e9e255345696932e9540ab5e24e43f448f18945034e7b9",
+          "url": "https://github.com/idris-community/idris2-getopts/archive/0d41b98f83f3707deb0ffbc595ef36b7d9cb9eab.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "ref1.ipkg"
+          ],
+          "name": "pack-dep-ref1",
+          "sha256": "3b7ca6cbacb410d9adf0965350be77f4e8867960e5f423dbbec892748e9e35f3",
+          "url": "https://github.com/stefan-hoeck/idris2-ref1/archive/aa3481eb07b371429129830390ebd8b0bbd2a194.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "array.ipkg"
+          ],
+          "name": "pack-dep-array",
+          "sha256": "5dd208055eef6c8a32565ee093ecef4316dc56ee013d4da80e89cc19da5a82ed",
+          "url": "https://github.com/stefan-hoeck/idris2-array/archive/f8cadcce589f14ea8586fae4fded3db9afb9e12b.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "bytestring.ipkg"
+          ],
+          "name": "pack-dep-bytestring",
+          "sha256": "0f8a8dbcec4e10416e1a5e86c09d1415b2a51199fecdd09d592da54874c5abc1",
+          "url": "https://github.com/stefan-hoeck/idris2-bytestring/archive/c275f407ce73354e89104323e1557f1a97b68bb2.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "core/ilex-core.ipkg"
+          ],
+          "name": "pack-dep-ilex-core",
+          "sha256": "2e115456d5e65a92ac6f9def475c87e0a4e35bd74f6becd0567876fb2e2f386c",
+          "url": "https://github.com/stefan-hoeck/idris2-ilex/archive/15ee11c345a5f4a52acfb08893526b90a504dfef.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "refined.ipkg"
+          ],
+          "name": "pack-dep-refined",
+          "sha256": "34c7a2595d860ebe9208dc6cd3a9e8814fde0bdd94a39ae3ce58ccceee88f464",
+          "url": "https://github.com/stefan-hoeck/idris2-refined/archive/3c076fbb4eb8456685019551443adc70c660c5d0.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "enum.ipkg"
+          ],
+          "name": "pack-dep-enum",
+          "sha256": "eda7716a6f675b3c2bc1e92daa2b26dfd49b0c60f9cebd9d2e5543780bd6934a",
+          "url": "https://github.com/stefan-hoeck/idris2-enum/archive/abce4da10149c1a233e977230508e97dedb69d5b.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "darray/darray.ipkg"
+          ],
+          "name": "pack-dep-darray",
+          "sha256": "5dd208055eef6c8a32565ee093ecef4316dc56ee013d4da80e89cc19da5a82ed",
+          "url": "https://github.com/stefan-hoeck/idris2-array/archive/f8cadcce589f14ea8586fae4fded3db9afb9e12b.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "ilex.ipkg"
+          ],
+          "name": "pack-dep-ilex",
+          "sha256": "2e115456d5e65a92ac6f9def475c87e0a4e35bd74f6becd0567876fb2e2f386c",
+          "url": "https://github.com/stefan-hoeck/idris2-ilex/archive/15ee11c345a5f4a52acfb08893526b90a504dfef.tar.gz"
+        },
+        {
+          "ipkgs": [
+            "toml/ilex-toml.ipkg"
+          ],
+          "name": "pack-dep-ilex-toml",
+          "sha256": "2e115456d5e65a92ac6f9def475c87e0a4e35bd74f6becd0567876fb2e2f386c",
+          "url": "https://github.com/stefan-hoeck/idris2-ilex/archive/15ee11c345a5f4a52acfb08893526b90a504dfef.tar.gz"
+        }
+      ],
+      "pack": {
+        "commit": "1cb2f32cec55baf45a52ad0ac3e7a63893d2871c",
+        "sha256": "da66ab76f5fe7b44c64b4c3b9bb2a1404bd711c29a1db3a8f164944fb332c418"
+      },
+      "version": "2026.12.23"
     }
   }
 }
